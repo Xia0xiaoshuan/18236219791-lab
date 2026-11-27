@@ -1,3 +1,5 @@
+![花枝与花瓣之间，一艘渔船驶向远处的灯塔](./art/harbor-flowers.png)
+
 ## Hi there 👋
 
 <!--
